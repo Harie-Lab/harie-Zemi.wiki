@@ -1,3 +1,4 @@
+![image0 (1)](https://user-images.githubusercontent.com/36259351/214521563-e3e6fe8e-9d11-4a92-bbba-bbf5256d4922.jpeg)
 # 行事計画
 
 2021.08.09 前期最終ゼミ活動発表会 Final presentation of the first semister
