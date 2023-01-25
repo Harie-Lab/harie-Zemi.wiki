@@ -36,3 +36,43 @@ Workshop Best Poster Paper受賞*
 **※時間注意！！！！**  
 12/23 10:00～  
 **22/01/13(Thi) 13:00～**  
+
+## 自主ゼミ
+
+人数が少なくなったため，発表の回転が早くなりすぎるため，3週間に一度，勉強会を開きます．  
+テーマは「**タクシーアプリ**」の作成です．
+
+2021.10.05(already)→   
+2021.10.29(already)→ 
+デザインの決定，コーダーの決定  
+Aashish, Rajan, 池田による発表．  
+
+
+→2021.11.19
+→2021.12.17→
+一月中にどこかで一回  
+の全5回でできることにしましょう．
+
+### メンバーロール
+1. Aashish: Team leader/Team manager/Main page(Home)
+2. 池田: UI designとロゴ作成
+3. Sagar: Text translation/hiragana and Romaji with Dart
+4. Rajan: Map cordinates to place name with Dart
+5. Sangam:  source to destination fare estimation(Google map)
+
+
+### ToDo
+
+1. Aashish: spcecification design  
+2. 池田: figmaを使ってデザイン/プロトタイプ https://www.figma.com/
+3. Sagar: Locale
+4. Rajan: learn about Google map API
+5. Sangam: make the calculator
+
+
+## キャリアデザイン
+3年生は「進学」か「就職」かを選んでください．Choose your future; Going to school or getting a job
+
+就職の学生は，必ずインターンに参加すること．
+
+https://www.ryugakusei-support.com/student/intern/intern.html
