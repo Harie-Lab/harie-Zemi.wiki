@@ -10,11 +10,6 @@
 * [[How to write Graduation Thesis]] 
 * [[How to use Latex]] 
 
-
-# 成果物
-過去のIoTゼミ生による卒論  
-* [[Previous Graduated Thesis]] 
-
 # 過去の活動
 * [[Activities: 2021]] 
 * [[Activities: 2022]] 
