@@ -10,3 +10,11 @@ Git Bashを起動する．
 ## Githubアカウントの作成
 githubにアクセス．  
 [Github](https://github.com/)  
+
+## Gitの初期化
+* 既存のレポジトリ(システムを構成するコード置き場のような意味)をローカルに導入する場合
+**例. Telloの音声制御システムの導入**  
+
+
+git clone -b morita <repository-url>
+
