@@ -10,5 +10,6 @@
 # 過去の活動
 * [[Activities: 2021]] 
 * [[Activities: 2022]] 
+* [Activities: 2023]
 
 
