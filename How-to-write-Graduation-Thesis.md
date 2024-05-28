@@ -5,4 +5,4 @@
 
 ・[How to write graduation thesis](https://www.jou.ufl.edu/grad/forms/Guidelines-for-writing-thesis-or-dissertation.pdf)
 
-・[卒業論文テンプレート]()
+・[卒業論文テンプレート](https://github.com/Harie-Lab/harie-Zemi/files/15466132/BachelorThesisTemplate_kg_harie.zip)
