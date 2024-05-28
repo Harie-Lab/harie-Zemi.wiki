@@ -18,3 +18,5 @@ IoTゼミもtexを用いた論文作成をします．
 
 Texのテンプレートは下記に置いてあります．  
 [卒論テンプレート](https://github.com/IoT-Zemi-Wakhok/Main/tree/cd1ec9ad197608afe2c39ea6d98c811c3ffecaf8/Thesis/templates)
+
+[](https://github.com/IoT-Zemi-Wakhok/Main/tree/cd1ec9ad197608afe2c39ea6d98c811c3ffecaf8/Thesis/templates)
