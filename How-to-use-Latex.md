@@ -8,7 +8,9 @@ IoTゼミもtexを用いた論文作成をします．
 
 うまくいかない方は，オンラインでLatexコンパイル実行できる「[Overleaf](https://www.overleaf.com/)」がおすすめです．  
  
-1. [GraduationThesisTemplate.zip](https://github.com/IoT-Zemi-Wakhok/Main/blob/cd1ec9ad197608afe2c39ea6d98c811c3ffecaf8/Thesis/templates/GraduateThesisTemplate.zip)をダウンロードしてください．
+1. [BachelorThesisTemplate_kg_harie.zip](https://github.com/Harie-Lab/harie-Zemi/files/15466132/BachelorThesisTemplate_kg_harie.zip)をダウンロードしてください．
+<!--[GraduationThesisTemplate.zip](https://github.com/IoT-Zemi-Wakhok/Main/blob/cd1ec9ad197608afe2c39ea6d98c811c3ffecaf8/Thesis/templates/GraduateThesisTemplate.zip)
+-->
 2. [Overleaf](https://www.overleaf.com/)へ移動し，アカウントを作成してください．
 3. Overleafへ「GraduationThesisFormat.zip」をアップロードすると，コンパイルが失敗しエラーがでるはずです．
 4. [menu]→[Compiler]を選択し，pdfLatexから**Latex**へ変更してください．
